@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lienzo interactivo</title>
+
+  <style>
+    h1 {
+      font-family: fantasy;
+      color: rgba(6, 6, 189, 0.286);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-image: url("sayin1.jpg");
+      background-size: cover;
+    }
+
+    #lienzo {
+      width: 300px;
+      height: 200px;
+      border: 2px solid #333;
+      margin-bottom: 30px;
+      background-size: cover;
+      background-position: center;
+      background-image: url("base.jpg");
+      transition: background-image 0.3s;
+    }
+
+    .opciones {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .opciones img {
+      width: 80px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .opciones img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Faces Raza Sayain</h1>
+
+  <div id="lienzo"></div>
+
+  <div class="opciones">
+    <img src="sayin1.jpg" data-img="sayin1.jpg">
+    <img src="sayatin2.jpg" data-img="sayatin2.jpg">
+    <img src="sayayin3.jpg" data-img="sayayin3.jpg">
+    <img src="dios.jpg" data-img="dios.jpg">
+    <img src="blue.jpg" data-img="blue.jpg">
+    <img src="base.jpg" id="reset">
+  </div>
+
+  <script src="evolucion.js"></script>
+</body>
+</html>
